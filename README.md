@@ -1,7 +1,9 @@
 # **Basalt**
 
-Minecraft Java launcher I'm building in Rust. Fast, lightweight, made for playing with Fabric mods.
+A fast, lightweight Minecraft: Java Edition launcher and client for Windows, built in Rust.
 
-You log in with your Microsoft account and it checks you own the game before it'll launch. Windows only for now.
+Players sign in with their Microsoft account, and Basalt checks they own the game before launching. Built for smooth performance and Fabric mod support.
+
+Currently in testing. Public release coming soon.
 
 Not affiliated with Mojang or Microsoft.
